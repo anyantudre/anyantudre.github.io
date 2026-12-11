@@ -6,8 +6,8 @@ date: 2026-08-01
 organisation: "Google Research and Zindi"
 image: "awards/google-waxal-asr-challenge.png"
 image_alt: "The Google WAXAL ASR Challenge final standings, 2nd place"
-excerpt: "$4,000 USD out of 242 teams, for multilingual automatic speech recognition in three low-resource African languages."
-excerpt_fr: "4 000 USD sur 242 équipes, pour la reconnaissance automatique de la parole multilingue en trois langues africaines peu dotées."
+excerpt: "$4,000 USD out of 239 teams, for multilingual automatic speech recognition in three low-resource African languages."
+excerpt_fr: "4 000 USD sur 239 équipes, pour la reconnaissance automatique de la parole multilingue en trois langues africaines peu dotées."
 onward: /awards/2026-08-google-waxal/
 onward_label: "The award"
 ---
