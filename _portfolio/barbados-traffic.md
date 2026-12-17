@@ -5,7 +5,7 @@ excerpt_fr: "Solution d'apprentissage automatique pour prédire la congestion ro
 collection: portfolio
 date: 2026-01-15
 image: "portfolio/barbados-traffic.png"
-github_url: "https://github.com/anyantudre/barbados-traffic-analysis-challenge"
+github_url: "https://github.com/anyantudre/zindi-barbados-traffic-analysis"
 github_stars: 3
 tags: [Computer Vision, Video Analysis, Machine Learning, YOLO]
 ---
@@ -14,7 +14,7 @@ tags: [Computer Vision, Video Analysis, Machine Learning, YOLO]
 
 Machine Learning solution developed for the [Zindi Barbados Traffic Analysis Challenge](https://zindi.africa/competitions/barbados-traffic-analysis-challenge). The goal: predict traffic congestion levels 15 minutes into the future using video data from roundabout cameras.
 
-![Challenge Overview](https://github.com/anyantudre/barbados-traffic-analysis-challenge/blob/main/img/barbados-traffic-analysis-challenge-2.png)
+![Challenge Overview](https://github.com/anyantudre/zindi-barbados-traffic-analysis/blob/main/img/barbados-traffic-analysis-challenge-2.png)
 
 ## Challenge Constraints
 
@@ -60,5 +60,5 @@ Achieved competitive ranking in the final leaderboard using our ensemble approac
 
 ## Links
 
-- [GitHub Repository](https://github.com/anyantudre/barbados-traffic-analysis-challenge)
+- [GitHub Repository](https://github.com/anyantudre/zindi-barbados-traffic-analysis)
 - [Zindi Competition Page](https://zindi.africa/competitions/barbados-traffic-analysis-challenge)

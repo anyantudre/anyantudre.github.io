@@ -22,7 +22,7 @@ This result won the 1st place on the ILSVRC 2015 classification task. We also pr
 
 
 > - **Original Paper**: [Deep Residual Learning for Image Recognition](https://arxiv.org/abs/1512.03385)
-> - **GitHub Repo**: [Deep Learning Classics: Read, Review, Recode](https://github.com/anyantudre/Deep_Learning_Classics)
+> - **GitHub Repo**: [Deep Learning Classics: Read, Review, Recode](https://github.com/anyantudre/deep-learning-classics)
 {: .prompt-info }
 
 
@@ -110,7 +110,7 @@ Implementation Details (ImageNet):
   - Optimizer: **SGD** with momentum `0.9`.
   - Mini-batch size: `256`.
   - Learning rate: starts at `0.1`, divided by `10` on plateaus.
-  - Total training: up to `60k` iterations.
+  - Total training: up to `600k` iterations.
   - Weight decay: `0.0001`.
   - All plain and residual networks are **trained from scratch**.
 

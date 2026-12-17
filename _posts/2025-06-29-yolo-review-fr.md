@@ -21,7 +21,7 @@ L'architecture est **très rapide** : le modèle YOLO de base tourne en temps r�
 
 
 > - **Article original** : [You Only Look Once: Unified, Real-Time Object Detection](https://arxiv.org/abs/1506.02640)
-> - **Dépôt GitHub** : [Deep Learning Classics: Read, Review, Recode](https://github.com/anyantudre/Deep_Learning_Classics)
+> - **Dépôt GitHub** : [Deep Learning Classics: Read, Review, Recode](https://github.com/anyantudre/deep-learning-classics)
 {: .prompt-info }
 
 

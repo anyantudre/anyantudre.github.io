@@ -6,8 +6,8 @@ excerpt_fr: "Ensemble de notebooks pour le VLM Florence-2 de Microsoft : infére
 collection: portfolio
 date: 2024-07-01
 image: "portfolio/florence2.png"
-github_url: "https://github.com/anyantudre/Florence-2-Vision-Language-Model"
-github_stars: 147
+github_url: "https://github.com/anyantudre/florence-2-cookbook"
+github_stars: 225
 tags: [Computer Vision, VLM, Deep Learning, Hugging Face]
 ---
 
@@ -56,6 +56,6 @@ Florence-2 is an advanced, lightweight foundation vision-language model (0.2B an
 
 ## Links
 
-- [GitHub Repository](https://github.com/anyantudre/Florence-2-Vision-Language-Model)
+- [GitHub Repository](https://github.com/anyantudre/florence-2-cookbook)
 - [Florence-2 Technical Report](https://arxiv.org/abs/2311.06242)
 - [Hugging Face Model](https://huggingface.co/microsoft/Florence-2-large)

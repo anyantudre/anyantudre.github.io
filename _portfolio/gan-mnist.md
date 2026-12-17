@@ -6,7 +6,6 @@ excerpt_fr: "Implémentation d'un GAN convolutif profond en PyTorch, pour géné
 collection: portfolio
 date: 2023-08-01
 image: "portfolio/gan-mnist.png"
-github_url: "https://github.com/anyantudre/Generative-Adversarial-Networks-GANs"
 tags: [Deep Learning, GANs, PyTorch, Generative AI]
 ---
 
@@ -57,6 +56,5 @@ The trained generator produces realistic handwritten digits across all classes (
 
 ## Links
 
-- [GitHub Repository](https://github.com/anyantudre/Generative-Adversarial-Networks-GANs)
 - [Original GAN Paper](https://arxiv.org/abs/1406.2661)
 - [DCGAN Paper](https://arxiv.org/abs/1511.06434)

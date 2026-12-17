@@ -6,8 +6,8 @@ excerpt_fr: "Boîte à outils libre pour collecter, prétraiter, aligner et norm
 collection: portfolio
 date: 2025-06-07
 image: "portfolio/Moore_Language.png"
-github_url: "https://github.com/anyantudre/MooreSpeechCorpora"
-github_stars: 3
+github_url: "https://github.com/anyantudre/FasoSpeechCorpora"
+github_stars: 7
 tags: [Speech Processing, Low-Resource NLP, Hugging Face, ASR, TTS]
 ---
 
@@ -31,5 +31,5 @@ This toolkit helps the research community address data scarcity challenges for l
 
 ## Links
 
-- [GitHub Repository](https://github.com/ANYANTUDRE/Moore-Speech-Corpora-Toolkit)
+- [GitHub Repository](https://github.com/anyantudre/FasoSpeechCorpora)
 - [Blog Post: Collecting Mooré Data from the Bible](/blog/posts/moore-speech-corpora/)
