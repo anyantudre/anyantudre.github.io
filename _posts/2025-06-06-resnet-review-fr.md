@@ -21,7 +21,7 @@ Nous apportons des preuves empiriques montrant que ces réseaux résiduels sont 
 
 
 > - **Article original** : [Deep Residual Learning for Image Recognition](https://arxiv.org/abs/1512.03385)
-> - **Dépôt GitHub** : [Deep Learning Classics: Read, Review, Recode](https://github.com/anyantudre/Deep_Learning_Classics)
+> - **Dépôt GitHub** : [Deep Learning Classics: Read, Review, Recode](https://github.com/anyantudre/deep-learning-classics)
 {: .prompt-info }
 
 
@@ -35,7 +35,7 @@ _Meme ResNet_
 > ***« Apprendre de meilleurs réseaux, est-ce aussi simple qu’empiler plus de couches ? »***
 {: .prompt-info }
 
-**En bref : non.** Les auteurs montrent empiriquement qu’en augmentant la profondeur, la précision se sature puis **se dégrade** : **ajouter des couches à un modèle déjà assez profond augmente l’erreur d’entraînement et de test.** C’est contre-intuitif : un modèle plus profond pourrait en théorie au moins égaler un plus shallow en copiant ses paramètres et en ajoutant des couches identité, mais en pratique ce n’est pas le cas.
+**En bref : non.** Les auteurs montrent empiriquement qu’en augmentant la profondeur, la précision se sature puis **se dégrade** : **ajouter des couches à un modèle déjà assez profond augmente l’erreur d’entraînement et de test.** C’est contre-intuitif : un modèle plus profond pourrait en théorie au moins égaler un modèle moins profond en copiant ses paramètres et en ajoutant des couches identité, mais en pratique ce n’est pas le cas.
 
 
 
@@ -63,7 +63,7 @@ _Connexion résiduelle_
 
 
 ## Pourquoi ça marche ?
-La dégradation suggère que les solveurs peinent à approximer des mappings identité par plusieurs couches non linéaires. Avec la formulation résiduelle, si l’identité est optimale, les solveurs peuvent simplement pousser les poids vers zéro. En pratique, l’identité n’est rarement optimale, mais la reformulation **préconditionne** le problème : si la fonction optimale est plus proche de l’identité que de zéro, il est plus facile d’apprendre les perturbations par rapport à l’identité.
+La dégradation suggère que les solveurs peinent à approximer des mappings identité par plusieurs couches non linéaires. Avec la formulation résiduelle, si l’identité est optimale, les solveurs peuvent simplement pousser les poids vers zéro. En pratique, l’identité est rarement optimale, mais la reformulation **préconditionne** le problème : si la fonction optimale est plus proche de l’identité que de zéro, il est plus facile d’apprendre les perturbations par rapport à l’identité.
 
 
 
@@ -73,7 +73,7 @@ Les réseaux résiduels sont construits en insérant des **connexions courtes** 
 ![ResNet](/images/blog/img_resnet/ResNet_Paper_5.png){: width="1000" height="700" }
 _Connexion résiduelle_
 
-Détails (ImageNet) : **augmentation de données** (côté court dans [256, 480], crop 224×224, flip), **Batch Normalization** après chaque conv, **pas de Dropout**, **SGD** momentum 0.9, batch 256, LR 0.1 divisé par 10 sur plateau, ~60k itérations, weight decay 0.0001.
+Détails (ImageNet) : **augmentation de données** (côté court dans [256, 480], crop 224×224, flip), **Batch Normalization** après chaque conv, **pas de Dropout**, **SGD** momentum 0.9, batch 256, LR 0.1 divisé par 10 sur plateau, ~600k itérations, weight decay 0.0001.
 
 ![ResNet](/images/blog/img_resnet/ResNet_Paper_2.png){: width="600" height="500" }
 _Connexion résiduelle_

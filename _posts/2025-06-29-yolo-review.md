@@ -19,7 +19,7 @@ Our unified architecture is extremely fast. Our base YOLO model processes images
 
 
 > - **Original Paper**: [You Only Look Once: Unified, Real-Time Object Detection](https://arxiv.org/abs/1506.02640)
-> - **GitHub Repo**: [Deep Learning Classics: Read, Review, Recode](https://github.com/anyantudre/Deep_Learning_Classics)
+> - **GitHub Repo**: [Deep Learning Classics: Read, Review, Recode](https://github.com/anyantudre/deep-learning-classics)
 {: .prompt-info }
 
 

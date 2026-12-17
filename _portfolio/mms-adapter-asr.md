@@ -6,7 +6,6 @@ excerpt_fr: "Scripts et utilitaires pour affiner les modèles à adaptateurs MMS
 collection: portfolio
 date: 2024-10-21
 image: "portfolio/mms_map.png"
-github_url: "https://github.com/anyantudre/mms-adapter-asr-finetuning"
 tags: [Speech Recognition, NLP, Low-Resource Languages, Hugging Face]
 ---
 
@@ -69,7 +68,6 @@ Meta's MMS supports 1,100+ languages with models for:
 
 ## Links
 
-- [GitHub Repository](https://github.com/anyantudre/mms-adapter-asr-finetuning)
 - [MMS Paper](https://arxiv.org/abs/2305.13516)
 - [Hugging Face MMS Models](https://huggingface.co/facebook/mms-1b-all)
 - [Fine-tuning MMS Adapters Blog](https://huggingface.co/blog/mms_adapters)

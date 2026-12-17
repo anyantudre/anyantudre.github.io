@@ -1,51 +1,38 @@
 ---
-title: "Energy Demand Forecasting for Africa - DataTour 2024"
-title_fr: "Prévision de la demande énergétique en Afrique - DataTour 2024"
-excerpt: "2nd place solution at the pan-African Data Science Nations Cup. Developed regression models to predict energy demand across 50+ African countries.<br/><br/>**Technologies:** Scikit-learn, Pandas, NumPy, Data Visualization"
-excerpt_fr: "Solution classée 2e à la Coupe panafricaine des nations de data science. Modèles de régression prédisant la demande énergétique dans plus de 50 pays africains.<br/><br/>**Technologies :** Scikit-learn, Pandas, NumPy, visualisation de données"
+title: "Sales Forecasting - DataTour 2024"
+title_fr: "Prévision des ventes - DataTour 2024"
+excerpt: "2nd place solution at the Pan-African Data Science Nations Cup. Units sold per product, forecast for the coming month with a majority vote of six tree models.<br/><br/>**Technologies:** Scikit-learn, XGBoost, LightGBM, CatBoost, Pandas"
+excerpt_fr: "Solution classée 2e à la Coupe panafricaine des nations de data science. Unités vendues par produit, prévues pour le mois suivant par vote majoritaire de six modèles d'arbres.<br/><br/>**Technologies :** Scikit-learn, XGBoost, LightGBM, CatBoost, Pandas"
 collection: portfolio
 date: 2024-12-31
-image: "portfolio/energy.jpg"
-github_url: "https://github.com/ANYANTUDRE/DataTour-2024-Pan-African-Nations-Cup"
-github_stars: 5
-tags: [Machine Learning, Data Science, Energy, XGBoost]
+image: "awards/datatour-award.jpeg"
+github_url: "https://github.com/anyantudre/datatour-2024-forecasting"
+github_stars: 6
+tags: [Machine Learning, Data Science, Forecasting, XGBoost]
 ---
 
 ## Overview
 
-Led a team to **2nd place** at the **DataTour 2024 - pan-African Data Science Nations Cup**, a competition featuring 100+ teams from across Africa. The challenge focused on predicting energy demand to improve resource allocation across the continent.
+Led a team of three to **2nd place** at the **DataTour 2024 - Pan-African Data Science Nations Cup**, organized by Data Afrique Hub, against 100+ teams from about ten African countries.
 
 ## The Challenge
 
-- **Objective**: Forecast energy demand across 50+ African countries
-- **Data**: Socio-economic and environmental factors including GDP, population, climate data, and historical energy consumption
-- **Evaluation**: Based on prediction accuracy and model interpretability
+- **National phase**: forecast the projected energy demand of African regions, to plan solar infrastructure
+- **Final**: forecast the units of each product sold in November 2024, from past sales, promotions, holidays, weather and stock
 
 ## Our Approach
 
-### Data Analysis
-- Extensive exploratory data analysis to understand patterns across different regions
-- Feature engineering based on domain knowledge of energy consumption drivers
+- Fill the many gaps in the data from its own structure
+- Add date features and features from the product ID
+- Train six models: XGBoost, CatBoost, LightGBM, HistGradientBoosting, gradient boosting and random forest
+- Combine their rounded predictions by majority vote
 
-### Modeling
-- Ensemble of regression models (Gradient Boosting, Random Forest, XGBoost)
-- Cross-validation strategies accounting for geographical and temporal dependencies
-- Feature importance analysis for interpretability
+## Results
 
-### Results
-- **Ranked Top 3** on the final leaderboard
-- Strong performance on both accuracy and robustness metrics
-
-## Technologies
-
-- **Data Processing**: Pandas, NumPy
-- **Visualization**: Matplotlib, Seaborn
-- **ML**: Scikit-learn, XGBoost, LightGBM
-
-## Impact
-
-Accurate energy demand forecasting helps African nations better plan infrastructure investments and resource allocation, contributing to sustainable development goals.
+- **2nd in the final**, with a MAPE of 0.2373
+- 0.2449 on our validation data
 
 ## Links
 
+- [GitHub Repository](https://github.com/anyantudre/datatour-2024-forecasting)
 - [Competition Announcement on LinkedIn](https://bit.ly/datatour2024)

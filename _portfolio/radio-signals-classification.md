@@ -6,7 +6,7 @@ excerpt_fr: "Modèle d'apprentissage profond classant des signaux radio à parti
 collection: portfolio
 date: 2024-03-01
 image: "portfolio/radio-signals.png"
-github_url: "https://github.com/anyantudre/Radio-Signals-Classification"
+github_url: "https://github.com/anyantudre/radio-signal-classification"
 tags: [Deep Learning, Signal Processing, PyTorch, Audio]
 ---
 
@@ -52,4 +52,4 @@ Using **timm (PyTorch Image Models)** for transfer learning:
 
 ## Links
 
-- [GitHub Repository](https://github.com/anyantudre/Radio-Signals-Classification)
+- [GitHub Repository](https://github.com/anyantudre/radio-signal-classification)

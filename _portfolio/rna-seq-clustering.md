@@ -6,7 +6,7 @@ excerpt_fr: "Partitionnement non supervisé de données d'expression génique pa
 collection: portfolio
 date: 2025-05-25
 image: "portfolio/robotic_dna.jpg"
-github_url: "https://github.com/anyantudre/RNA-Seq-Pan-Cancer-Clustering-for-Tumor-Identification"
+github_url: "https://github.com/anyantudre/rna-seq-cancer-clustering"
 github_stars: 2
 tags: [Bioinformatics, Machine Learning, Clustering, Healthcare AI]
 ---
@@ -61,5 +61,5 @@ The unsupervised approach successfully identified distinct gene expression patte
 
 ## Links
 
-- [GitHub Repository](https://github.com/anyantudre/RNA-Seq-Pan-Cancer-Clustering-for-Tumor-Identification)
+- [GitHub Repository](https://github.com/anyantudre/rna-seq-cancer-clustering)
 - [TCGA Pan-Cancer Analysis](https://www.cancer.gov/tcga)
