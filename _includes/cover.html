@@ -1,0 +1,5 @@
+{%- if post.cover -%}
+{% include covers/{{ post.cover }}.svg %}
+{%- elsif post.image.path -%}
+<img src="{{ post.image.path | relative_url }}" alt="" loading="lazy">
+{%- endif -%}

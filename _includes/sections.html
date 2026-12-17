@@ -1,0 +1,20 @@
+{%- comment -%} Wraps each h2 of the content in a section, with the speech line under its heading {%- endcomment -%}
+{%- assign parts = content | split: '<h2' -%}
+{%- for part in parts -%}
+{%- if forloop.first -%}
+{%- assign opening = part | strip -%}
+{%- if opening != '' %}
+<section class="sec">
+{% include code.html html=opening %}
+</section>
+{%- endif -%}
+{%- else -%}
+{%- assign heading = part | split: '</h2>' | first -%}
+{%- assign rest = part | split: '</h2>' | last %}
+<section class="sec">
+<h2{{ heading }}</h2>
+<div class="rule" aria-hidden="true"><i></i></div>
+{% include code.html html=rest %}
+</section>
+{%- endif -%}
+{%- endfor -%}

@@ -1,0 +1,3 @@
+{%- assign minutes = include.content | strip_html | number_of_words | divided_by: site.words_per_minute -%}
+{%- if minutes < 1 %}{% assign minutes = 1 %}{% endif -%}
+{{ minutes }} {{ t.min_read }}

@@ -1,432 +1,74 @@
-
 en:
-  code: en
-  name: English
-  other_code: fr
-  other_name: Français
-
-  months:
-    - January
-    - February
-    - March
-    - April
-    - May
-    - June
-    - July
-    - August
-    - September
-    - October
-    - November
-    - December
-  months_abbr:
-    - Jan
-    - Feb
-    - Mar
-    - Apr
-    - May
-    - Jun
-    - Jul
-    - Aug
-    - Sep
-    - Oct
-    - Nov
-    - Dec
-
+  months: [January, February, March, April, May, June, July, August, September, October, November, December]
+  months_abbr: [Jan, Feb, Mar, Apr, May, Jun, Jul, Aug, Sep, Oct, Nov, Dec]
+  description: "I am interested in natural language processing (NLP), especially its intersections with deep learning and speech processing."
   skip: "Skip to content"
-  toggle_theme: "toggle theme"
   primary_nav: "Primary"
-  language: "Language"
-  js:
-    copy: "Copy"
-    copied: "Copied"
-    copy_failed: "Copy failed"
-    copy_aria: "Copy the code listing to the clipboard"
-    copied_aria: "Code copied to the clipboard"
-    scroll_region: "Scrollable region"
-  aria_email: "Email %s"
-  aria_post_details: "About this post"
-  nav:
-    home: "About"
-    work: "Work"
-    blog: "Writing"
-    talks: "Teaching"
-    cv: "CV"
-
-  h1_welcome: "Welcome to my personal website!"
-  motto: "&laquo;&#8239;Ad astra, per aspera&#8239;&raquo;"
-  h_news: "News"
-  h_about: "About me"
-  h_education: "Education"
-  h_experience: "Experience"
-  h_work: "Selected work"
-  h_awards: "Awards"
-  h_posts: "Latest posts"
-  role: "Machine Learning Engineer"
-  news_page: "News, page %1 of %2"
-  all_projects: "All %s projects &rarr;"
-  all_posts: "All blog posts &rarr;"
+  to_light: "Switch to light theme"
+  to_dark: "Switch to dark theme"
+  back_up: "Back to top"
+  visitors: "Visitors"
+  descent_alt: "Contour lines of a loss surface and a descent from a start point to the minimum, where the name sits."
+  descent_drag: "Start point, drag it or use the arrow keys"
   min_read: "min read"
-  map_rubric: "Where readers come from"
-
-  back_up: "Back up the page"
-  the_minimum: "the minimum"
-  rights: "All rights reserved."
-  set_in: "set in EB Garamond &amp; Karla"
-  last_updated: "Site last updated"
-  rss: "RSS feed"
-  sitemap: "Sitemap"
-  descent_attrib: "[gradient descent, Cauchy 1847, M&eacute;thode g&eacute;n&eacute;rale]"
-  descent_alt: "A loss surface drawn as faint concentric contour lines, with a gradient-descent path entering from the upper right and stepping down to a marked minimum where the name sits."
-  descent_eq_alt: "theta is updated to theta minus eta times the gradient of the loss"
-
-  work_title: "Work"
-  about_this_list: "About this list"
-  tags: "Tags"
-  rubric_project: "Project"
-  this_project: "This project"
-  links: "Links"
-  code: "Code"
-  writeup: "Write-up"
-  details: "Details"
-  see_project: "See the project"
-  all_projects_short: "All&nbsp;projects"
-  all_projects_arrow: "All projects &rarr;"
-  the_repository: "The repository &rarr;"
-  stars_one: "star"
-  stars_many: "stars"
-  star_one: "star on GitHub"
-  star_many: "stars on GitHub"
-  related: "You may also enjoy"
-  full_cv: "The full CV &rarr;"
-  back_home: "Back to the home page &rarr;"
-
-  rubric_news: "News"
-  this_milestone: "This milestone"
-  more: "More"
-  all_news_short: "All&nbsp;news"
-  all_news_arrow: "All news &rarr;"
-  more_news: "More news"
-
-  blog_title: "Writing"
-  cat:
-    paper_review: "Paper reviews"
-    tutorial: "Tutorials"
-  both_languages: "Both languages"
-  colophon: "Colophon"
-  on_this_page: "On this page"
-  filed_under: "Filed under"
-  everything_in_cat: "Everything in this category"
-  published: "Published"
-  length: "Length"
-  words: "words"
-  also_in: "Also in"
-  categories: "Categories"
-  share_on: "Share on"
-  prev_next: "Previous &amp; next"
-  previous: "Previous"
-  next: "Next"
+  contents: "Contents"
+  copy: "Copy"
+  copied: "Copied"
+  copy_link: "Copy link"
+  share: "Share"
   comments: "Comments"
-  in_other_lang: "En fran&ccedil;ais &rarr;"
-  visits_alt: "Visits to this page"
-
-  cv_title: "Curriculum vitae"
-  cv_in: "In ["
-  cv_out: "Out["
-  cv_close: "]:"
-  pdf_version: "PDF version"
-  cv_identity: "About"
-  cv_experience: "Experience"
-  cv_education: "Education"
-  cv_skills: "Technical skills"
-  cv_awards: "Awards"
-  cv_certifications: "Certifications"
-  cv_teaching: "Teaching &amp; talks"
-  cv_additional: "Additional information"
-  cv_leadership: "Leadership &amp; volunteering"
-  cv_in_full: "In full"
-  cv_extras: "Everything outside the CV &rarr;"
-
-  talks_title: "Teaching &amp; talks"
-  h_teaching: "Teaching"
-  h_talks: "Talks"
-  instructor: "Instructor"
-  talk: "Talk"
-  slides: "Slides (PDF)"
-  nothing_yet: "Nothing here yet."
-
-  in_vision: "vision"
-  in_language: "language"
-  in_speech: "speech"
-  in_curiosity: "Scientific curiosity"
-  in_deep_work: "Deep work"
-  in_critical: "Critical thinking"
-  mlp_nav: "Sections of this page"
-  mlp_mark: "Sections of the home page"
-  mlp_title: "This page, drawn as a 3&#8211;5&#8211;5&#8211;7 multilayer perceptron: scientific curiosity, deep work and critical thinking feed forward to seven output units, and every output unit is a section below. The unit that is active is the section in view."
-  mlp_cap: "A simple yet powerful formula I love. Each f is a layer, and the length of the chain gives the depth, which is where the name deep learning comes from. One hidden layer can approximate any continuous function, but it may need to be infeasibly large, and a deeper model can often make do with fewer units. The three inputs are what shape my personality and my profile."
-  mlp_cap_follow: "The outputs are the sections of this page: follow one and the page goes there."
-  mlp_cap_list: "The outputs are the sections of this page, listed below."
-  mlp_eq_alt: "f of x equals f three of f two of f one of x"
-  mlp_attrib: "[deep feedforward networks, Goodfellow et al. 2016, Deep Learning]"
-  pc_alt: "A single artificial neuron. Three inputs (vision, language and speech) are weighted, summed together with a bias, passed through an activation function, and produce one output."
-  pc_output: "output"
-  pc_eqn_alt: "y equals phi of the weighted sum plus b"
-  pc_attrib: "[one artificial neuron, Rosenblatt 1958, The Perceptron]"
-  pc_gloss: "One artificial neuron: it multiplies each input by a weight, adds a bias b, and passes the sum through an activation φ to produce its output. On its own it can only split its inputs with a linear boundary, so it cannot learn XOR, the limit Minsky and Papert made famous in 1969. Stacked in layers, units like this one overcome that limit, and they are the building block of the deep networks behind many of the projects below. Here the three inputs are the fields I work in most: vision, language and speech."
-  at_terms:
-    - "Machine Learning"
-    - "Deep Learning"
-    - "Computer Vision"
-    - "NLP"
-    - "Speech Processing"
-    - "Data Science"
-    - "Data Engineering"
-    - "MLOps"
-  at_alt: "An eight by eight affinity map over Machine Learning, Deep Learning, Computer Vision, NLP, Speech Processing, Data Science, Data Engineering and MLOps. The diagonal is darkest. Off the diagonal the strongest cells link Deep Learning with Computer Vision, NLP and Speech Processing, Speech Processing with NLP, and Machine Learning with Deep Learning and Data Science. Data Engineering is closest to Data Science and MLOps. The weakest pairs are Computer Vision with Speech Processing and with Data Engineering, and Speech Processing with Data Science."
-  at_weak: "Weak"
-  at_strong: "Strong"
-  at_eqn_alt: "Attention of Q, K and V equals softmax of Q K transpose divided by the square root of d sub k, times V"
-  at_attrib: "[attention, Vaswani et al. 2017, Attention Is All You Need]"
-  at_gloss: "Eight terms that cover most of what I work on. Each cell shows how closely two of them are linked in my projects. Deep learning sits in the middle, tied to computer vision, NLP and speech processing, and the last two are tightly linked through my work on Moor&eacute;. Data engineering stays close to data science and MLOps. The grid is symmetric, which a real attention map almost never is, so read it as a picture of which ideas go together, not as weights from a trained model."
-
-  kinds:
-    Intensive Bootcamp: "Intensive Bootcamp"
-    Community Course: "Community Course"
-    Webinar: "Webinar"
-    Conference Stand: "Conference Stand"
-    Scholarship: "Scholarship"
-    National Recognition: "National Recognition"
-    Competition: "Competition"
-    Academic Excellence: "Academic Excellence"
-    Research Grant: "Research Grant"
-  places:
-    Online: "Online"
-    Remote: "Remote"
-    Burkina Faso / Remote: "Burkina Faso / Remote"
-    UM6P, Morocco: "UM6P, Morocco"
-    Community Initiative: "Community Initiative"
-    Safi, Morocco: "Safi, Morocco"
-  orgs:
-    Presidency of Burkina Faso: "Presidency of Burkina Faso"
-    ENCG Oujda, Morocco: "ENCG Oujda, Morocco"
-    Association of Burkinabe Students in Morocco: "Association of Burkinabe Students in Morocco"
-    Google Research and Zindi: "Google Research and Zindi"
-    Stanford University & DeepLearning.AI: "Stanford University & DeepLearning.AI"
-    AWS & DeepLearning.AI: "AWS & DeepLearning.AI"
-    AI for Global Goals: "AI for Global Goals"
-
-fr:
-  code: fr
-  name: "Français"
-  other_code: en
-  other_name: English
-
-  months:
-    - janvier
-    - février
-    - mars
-    - avril
-    - mai
-    - juin
-    - juillet
-    - août
-    - septembre
-    - octobre
-    - novembre
-    - décembre
-  months_abbr:
-    - "janv."
-    - "févr."
-    - mars
-    - "avr."
-    - mai
-    - juin
-    - "juil."
-    - août
-    - "sept."
-    - "oct."
-    - "nov."
-    - "déc."
-
-  skip: "Aller au contenu"
-  toggle_theme: "changer de thème"
-  primary_nav: "Principale"
-  language: "Langue"
-  js:
-    copy: "Copier"
-    copied: "Copié"
-    copy_failed: "Échec de la copie"
-    copy_aria: "Copier le code dans le presse-papiers"
-    copied_aria: "Code copié dans le presse-papiers"
-    scroll_region: "Zone défilable"
-  aria_email: "Envoyer un e-mail à %s"
-  aria_post_details: "À propos de cet article"
-  nav:
-    home: "À propos"
-    work: "Travaux"
-    blog: "Écrits"
-    talks: "Enseignement"
-    cv: "CV"
-
-  h1_welcome: "Bienvenue sur mon site personnel&#8239;!"
-  motto: "&laquo;&#8239;Ad astra, per aspera&#8239;&raquo;"
-  h_news: "Actualités"
-  h_about: "À propos"
-  h_education: "Formation"
-  h_experience: "Expérience"
-  h_work: "Travaux choisis"
-  h_awards: "Distinctions"
-  h_posts: "Derniers articles"
-  role: "Ingénieur en apprentissage automatique"
-  news_page: "Actualités, page %1 sur %2"
-  all_projects: "Les %s projets &rarr;"
-  all_posts: "Tous les articles &rarr;"
-  min_read: "min de lecture"
-  map_rubric: "D&rsquo;o&ugrave; viennent les lecteurs"
-
-  back_up: "Remonter la page"
-  the_minimum: "le minimum"
-  rights: "Tous droits réservés."
-  set_in: "composé en EB Garamond &amp; Karla"
-  last_updated: "Dernière mise à jour"
-  rss: "Flux RSS"
-  sitemap: "Plan du site"
-  descent_attrib: "[descente de gradient, Cauchy 1847, M&eacute;thode g&eacute;n&eacute;rale]"
-  descent_alt: "Une surface de perte dessinée en courbes de niveau pâles, avec une trajectoire de descente de gradient qui entre par le haut à droite et descend par paliers jusqu&rsquo;au minimum, là où se trouve le nom."
-  descent_eq_alt: "thêta est remplacé par thêta moins êta fois le gradient de la perte"
-
-  work_title: "Travaux"
-  about_this_list: "À propos de cette liste"
-  tags: "Mots-clés"
-  rubric_project: "Projet"
-  this_project: "Ce projet"
-  links: "Liens"
+  more_posts: "Other posts"
+  next_post: "Next post"
+  previous_post: "Previous post"
+  latest_post: "Latest post"
+  search: "Search"
+  all: "All"
+  categories: "Categories"
+  tags: "Tags"
+  no_post: "No post found"
+  cats: {paper_review: "Paper reviews", tutorial: "Tutorials"}
+  cat: {paper_review: "Paper review", tutorial: "Tutorial"}
+  tag: {paper_review: "paper review", huggingface: "hugging face", moore: "mooré"}
+  up: {work: "Work", teaching: "Teaching", news: "News", awards: "Awards and certifications"}
+  stars: "GitHub stars"
   code: "Code"
-  writeup: "Le détail"
-  details: "Détails"
-  see_project: "Voir le projet"
-  all_projects_short: "Tous&nbsp;les&nbsp;projets"
-  all_projects_arrow: "Tous les projets &rarr;"
-  the_repository: "Le dépôt &rarr;"
-  stars_one: "étoile"
-  stars_many: "étoiles"
-  star_one: "étoile sur GitHub"
-  star_many: "étoiles sur GitHub"
-  related: "À lire aussi"
-  full_cv: "Le CV complet &rarr;"
-  back_home: "Retour à l&rsquo;accueil &rarr;"
-
-  rubric_news: "Actualité"
-  this_milestone: "Cette étape"
-  more: "En savoir plus"
-  all_news_short: "Toutes&nbsp;les&nbsp;actualités"
-  all_news_arrow: "Toutes les actualités &rarr;"
-  more_news: "Autres actualités"
-
-  blog_title: "Écrits"
-  cat:
-    paper_review: "Revues d&rsquo;articles"
-    tutorial: "Tutoriels"
-  both_languages: "Les deux langues"
-  colophon: "Colophon"
-  on_this_page: "Sur cette page"
-  filed_under: "Classé dans"
-  everything_in_cat: "Tout ce qui est classé ici"
-  published: "Publié le"
-  length: "Longueur"
-  words: "mots"
-  also_in: "Aussi en"
-  categories: "Catégories"
-  share_on: "Partager sur"
-  prev_next: "Précédent et suivant"
-  previous: "Précédent"
-  next: "Suivant"
+  slides: "Slides"
+  link: "Link"
+  more: "More"
+fr:
+  months: [janvier, février, mars, avril, mai, juin, juillet, août, septembre, octobre, novembre, décembre]
+  months_abbr: ["janv.", "févr.", mars, "avr.", mai, juin, "juil.", août, "sept.", "oct.", "nov.", "déc."]
+  description: "Je m’intéresse au traitement automatique des langues (TAL), surtout à ses intersections avec l’apprentissage profond et le traitement de la parole."
+  skip: "Aller au contenu"
+  primary_nav: "Navigation principale"
+  to_light: "Passer au thème clair"
+  to_dark: "Passer au thème sombre"
+  back_up: "Haut de page"
+  visitors: "Visiteurs"
+  descent_alt: "Lignes de niveau d’une fonction de perte et descente d’un point de départ jusqu’au minimum, là où se trouve le nom."
+  descent_drag: "Point de départ, à déplacer ou avec les flèches du clavier"
+  min_read: "min de lecture"
+  contents: "Sommaire"
+  copy: "Copier"
+  copied: "Copié"
+  copy_link: "Copier le lien"
+  share: "Partager"
   comments: "Commentaires"
-  in_other_lang: "In English &rarr;"
-  visits_alt: "Visites sur cette page"
-
-  cv_title: "Curriculum vitæ"
-  cv_in: "In ["
-  cv_out: "Out["
-  cv_close: "]:"
-  pdf_version: "Version PDF"
-  cv_identity: "À propos"
-  cv_experience: "Expérience"
-  cv_education: "Formation"
-  cv_skills: "Compétences techniques"
-  cv_awards: "Distinctions"
-  cv_certifications: "Certifications"
-  cv_teaching: "Enseignement &amp; conférences"
-  cv_additional: "Informations complémentaires"
-  cv_leadership: "Engagement associatif &amp; bénévolat"
-  cv_in_full: "En entier"
-  cv_extras: "Tout ce qui ne tient pas dans le CV &rarr;"
-
-  talks_title: "Enseignement &amp; conférences"
-  h_teaching: "Enseignement"
-  h_talks: "Conférences"
-  instructor: "Formateur"
-  talk: "Conférence"
-  slides: "Diapositives (PDF)"
-  nothing_yet: "Rien ici pour l&rsquo;instant."
-
-  in_vision: "vision"
-  in_language: "langage"
-  in_speech: "parole"
-  in_curiosity: "Curiosité scientifique"
-  in_deep_work: "Travail en profondeur"
-  in_critical: "Esprit critique"
-  mlp_nav: "Sections de cette page"
-  mlp_mark: "Sections de la page d&rsquo;accueil"
-  mlp_title: "Cette page, dessinée comme un perceptron multicouche 3&#8211;5&#8211;5&#8211;7 : la curiosité scientifique, le travail en profondeur et l&rsquo;esprit critique en entrée, sept unités de sortie, et chaque unité de sortie est une section ci-dessous. L&rsquo;unité active est la section à l&rsquo;écran."
-  mlp_cap: "Une formule simple mais puissante que j&rsquo;adore. Chaque f est une couche, et la longueur de la chaîne donne la profondeur, d&rsquo;où le nom d&rsquo;apprentissage profond. Une seule couche cachée peut approcher n&rsquo;importe quelle fonction continue, mais elle risque d&rsquo;être démesurément grande, et un modèle plus profond peut souvent se contenter de moins d&rsquo;unités. Les trois entrées sont ce qui façonne ma personnalité et mon profil."
-  mlp_cap_follow: "Les sorties sont les sections de cette page&#8239;: suivez-en une et la page vous y emmène."
-  mlp_cap_list: "Les sorties sont les sections de cette page, listées ci-dessous."
-  mlp_eq_alt: "f de x égale f trois de f deux de f un de x"
-  mlp_attrib: "[réseaux profonds à propagation avant, Goodfellow et al. 2016, Deep Learning]"
-  pc_alt: "Un seul neurone artificiel. Trois entrées (vision, langage et parole) sont pondérées, sommées avec un biais, passées dans une fonction d&rsquo;activation, et produisent une sortie."
-  pc_output: "sortie"
-  pc_eqn_alt: "y égale phi de la somme pondérée plus b"
-  pc_attrib: "[un neurone artificiel, Rosenblatt 1958, The Perceptron]"
-  pc_gloss: "Un neurone artificiel&#8239;: il multiplie chaque entrée par un poids, ajoute un biais b et fait passer la somme dans une activation φ pour produire sa sortie. Seul, il ne peut séparer ses entrées que par une frontière linéaire, et ne peut donc pas apprendre le XOR, la limite que Minsky et Papert ont rendue célèbre en 1969. Empilés en couches, ces neurones dépassent cette limite, et ils sont la brique de base des réseaux profonds derrière beaucoup des projets ci-dessous. Ici, les trois entrées sont les domaines dans lesquels je travaille le plus&#8239;: la vision, le langage et la parole."
-  at_terms:
-    - "Machine Learning"
-    - "Deep Learning"
-    - "Computer Vision"
-    - "NLP"
-    - "Speech Processing"
-    - "Data Science"
-    - "Data Engineering"
-    - "MLOps"
-  at_alt: "Une carte d&rsquo;affinité de huit sur huit entre Machine Learning, Deep Learning, Computer Vision, NLP, Speech Processing, Data Science, Data Engineering et MLOps. La diagonale est la plus sombre. Hors diagonale, les cases les plus fortes relient Deep Learning à Computer Vision, NLP et Speech Processing, Speech Processing à NLP, et Machine Learning à Deep Learning et Data Science. Data Engineering est le plus proche de Data Science et de MLOps. Les paires les plus faibles sont Computer Vision avec Speech Processing et avec Data Engineering, et Speech Processing avec Data Science."
-  at_weak: "Faible"
-  at_strong: "Fort"
-  at_eqn_alt: "Attention de Q, K et V égale softmax de Q K transposée divisé par la racine carrée de d indice k, le tout multiplié par V"
-  at_attrib: "[attention, Vaswani et al. 2017, Attention Is All You Need]"
-  at_gloss: "Huit termes qui couvrent l&rsquo;essentiel de mon travail. Chaque case montre à quel point deux d&rsquo;entre eux sont liés dans mes projets. Le Deep Learning est au centre, relié à Computer Vision, NLP et Speech Processing, et ces deux derniers sont étroitement liés par mon travail sur le moor&eacute;. Data Engineering reste proche de Data Science et de MLOps. La grille est symétrique, ce qu&rsquo;une vraie carte d&rsquo;attention n&rsquo;est presque jamais&#8239;: lisez-la comme un portrait des idées qui vont ensemble, pas comme les poids d&rsquo;un modèle entraîné."
-
-  kinds:
-    Intensive Bootcamp: "Bootcamp intensif"
-    Community Course: "Cours associatif"
-    Webinar: "Webinaire"
-    Conference Stand: "Stand de conférence"
-    Scholarship: "Bourse"
-    National Recognition: "Distinction nationale"
-    Competition: "Concours"
-    Academic Excellence: "Excellence académique"
-    Research Grant: "Bourse de recherche"
-  places:
-    Online: "En ligne"
-    Remote: "À distance"
-    Burkina Faso / Remote: "Burkina Faso / à distance"
-    UM6P, Morocco: "UM6P, Maroc"
-    Community Initiative: "Initiative associative"
-    Safi, Morocco: "Safi, Maroc"
-  orgs:
-    Presidency of Burkina Faso: "Présidence du Burkina Faso"
-    ENCG Oujda, Morocco: "ENCG Oujda, Maroc"
-    Association of Burkinabe Students in Morocco: "Association des Étudiants Burkinabè au Maroc"
-    Google Research and Zindi: "Google Research et Zindi"
-    Stanford University & DeepLearning.AI: "Université Stanford & DeepLearning.AI"
-    AWS & DeepLearning.AI: "AWS & DeepLearning.AI"
-    AI for Global Goals: "AI for Global Goals"
+  more_posts: "Autres articles"
+  next_post: "Article suivant"
+  previous_post: "Article précédent"
+  latest_post: "Dernier article"
+  search: "Rechercher"
+  all: "Tout"
+  categories: "Catégories"
+  tags: "Mots-clés"
+  no_post: "Aucun article trouvé"
+  cats: {paper_review: "Revues d’articles", tutorial: "Tutoriels"}
+  cat: {paper_review: "Revue d’article", tutorial: "Tutoriel"}
+  tag: {paper_review: "revue d’article", huggingface: "hugging face", moore: "mooré", speech-recognition: "reconnaissance de la parole"}
+  up: {work: "Travaux", teaching: "Enseignement", news: "Actualités", awards: "Prix et certifications"}
+  stars: "étoiles GitHub"
+  code: "Code"
+  slides: "Présentation"
+  link: "Lien"
+  more: "Plus"

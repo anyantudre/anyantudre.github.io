@@ -1,0 +1,58 @@
+---
+layout: default
+view: home
+lang: en
+title: "About"
+permalink: /
+redirect_from: 
+  - /about/
+  - /about.html
+---
+<section class="split hero">
+  <div>
+    <h1>Wendyellé A. Alban NYANTUDRE</h1>
+    <p class="lede">I am interested in natural language processing (NLP), especially its intersections with deep learning and speech processing.</p>
+    <figure class="net" aria-label="Sections of this page"><svg data-in="Scientific curiosity|Deep work|Critical thinking"></svg><ul><li><a href="#news">News</a></li><li><a href="#about">About me</a></li><li><a href="#posts">From the blog</a></li><li><a href="/projects/">Work</a></li><li><a href="/teaching-talks/">Teaching</a></li><li><a href="/cv/">CV</a></li></ul></figure>
+  </div>
+  <div class="me">
+    <img src="/images/profile.jpg" alt="Portrait of Alban Nyantudre" width="284" height="355">
+    <div>
+    <p class="note"><b>Machine Learning Engineer</b><br>Open to PhD positions<br>Safi, Morocco, he/him</p>
+    <ul class="note"><li><a href="mailto:nyantudrealban@gmail.com">{% include icon.html n="mail" %}nyantudrealban@gmail.com</a></li><li><a href="https://github.com/anyantudre">{% include icon.html n="gh" %}GitHub</a></li><li><a href="https://www.linkedin.com/in/anyantudre">{% include icon.html n="li" %}LinkedIn</a></li><li><a href="https://x.com/anyantudre">{% include icon.html n="x" %}X</a></li></ul>
+    <p class="motto" lang="la">« Ad astra, per aspera »</p>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="news">
+  <h2>News</h2><div class="rule" aria-hidden="true"><i></i></div>
+  <ul class="say">
+{%- for item in site.data.news limit: 4 %}
+    {% include news-item.html %}
+{%- endfor %}
+  </ul>
+  <p class="seeall"><a href="/news/"><span>All news</span>{% include arrow.html %}</a></p>
+</section>
+
+<section class="sec" id="about">
+  <h2>About me</h2><div class="rule" aria-hidden="true"><i></i></div>
+  <div class="split">
+    <div class="prose">
+      <p>I’m an engineer. In July 2026 I graduated with a <strong>Diplôme d’Ingénieur d’État in Computer Science and Artificial Intelligence</strong> from the <a href="https://ensas.uca.ma/">École Nationale des Sciences Appliquées</a> in Safi (Cadi Ayyad University). I have strong foundations in applied mathematics and computer science with a passion for machine and deep learning. I’m currently <strong>open to PhD positions</strong>. My research interest is broadly deep learning, and more particularly NLP, computer vision, multimodal learning, multilingual models, speech technologies and reinforcement learning.</p>
+      <p>Alongside my previous studies, I contributed to training and deploying translation, speech recognition and speech synthesis models for Mooré, a low-resource language with over 7 million speakers and very little data. Most recently, from March to August 2026, as a Mitacs Globalink research intern, I worked on hybrid quantum-classical generative modelling for the <i>de novo</i> design of 5-lipoxygenase inhibitors (for the treatment of inflammatory diseases) at the Université de Moncton (Canada).</p>
+      <p>Feel free to explore my <a href="/projects/">projects</a>, check out my <a href="/blog/">blog</a>, or <a href="mailto:nyantudrealban@gmail.com">get in touch</a>.</p>
+    </div>
+    <div class="note prose"><p>A <a href="https://en.wikipedia.org/wiki/Dipl%C3%B4me_d%27Ing%C3%A9nieur"><i>Diplôme d’Ingénieur d’État</i></a> is five years of study, at Master’s level.</p><p>5-lipoxygenase (5-LOX) is an enzyme involved in many inflammatory diseases.</p></div>
+  </div>
+</section>
+
+<section class="sec" id="posts">
+  <div class="sec-h"><h2>From the blog</h2><div class="arr"><button type="button" aria-label="Previous posts">{% include arrow.html back=true %}</button><button type="button" aria-label="Next posts">{% include arrow.html %}</button></div></div><div class="rule" aria-hidden="true"><i></i></div>
+  <div class="posts">
+{%- assign latest = site.posts | where: "lang", page.lang %}
+{%- for post in latest limit: 5 %}
+    <article><a href="{{ post.url }}"><span class="cover" aria-hidden="true">{% include cover.html %}</span><span><h3>{{ post.title }}</h3><p class="note">{% include post-meta.html %}</p></span></a></article>
+{%- endfor %}
+  </div>
+  <p class="seeall"><a href="/blog/"><span>All posts</span>{% include arrow.html %}</a></p>
+</section>

@@ -1,0 +1,68 @@
+.sec>h2{font-size:calc(clamp(2rem,4vw,2.625rem)*var(--h-scale));line-height:1.12}
+.sec:first-of-type{padding-top:var(--s7)}
+.sec:first-of-type .rule{margin-bottom:var(--s6)}
+/* Entry, shared by the three layouts */
+.it h3{overflow-wrap:break-word}
+.it p{max-width:34em}
+.it .tx p{margin-top:6px}
+.it .res{align-content:start}
+.nb{white-space:nowrap}
+.pub h3{font-size:calc(1.5rem*var(--h-scale));line-height:1.25}
+.fig,.io{display:none}
+.meta b{font-variant-numeric:tabular-nums}
+html .fig{display:block;position:relative}
+.meta{margin-top:var(--s3)}
+.it .res{margin-top:var(--s2)}
+.it:not(.pub) h3{font-size:calc(1.5rem*var(--h-scale));line-height:1.24}
+.fact::before{content:", "}
+.fig svg{width:100%;height:auto;overflow:visible;fill:none;stroke:rgb(var(--ink-rgb));stroke-width:1.25;stroke-linecap:round;stroke-linejoin:round}
+.fig .q{stroke-opacity:.38}
+.fig .g{stroke-opacity:.2}
+.fig .a{stroke:var(--accent);stroke-width:1.75}
+.fig .p{fill:var(--bg)}
+.fig .f{fill:rgb(var(--ink-rgb));stroke:none}
+.fig .af{fill:var(--accent);stroke:none}
+.fig text{font:400 .875rem/1 var(--sans);fill:var(--muted);stroke:var(--bg);stroke-width:5px;paint-order:stroke;font-variant-numeric:tabular-nums}
+.fig .at{fill:var(--accent)}
+.fig .say{font:italic 1.3125rem/1 var(--serif);fill:var(--text)}
+.fig .sm{font-size:1.0625rem}
+.fig .atom{font:500 1rem/1 var(--sans);fill:var(--text);stroke-width:8px}
+html .it+.it{margin-top:var(--s8)}
+.fig{background:var(--surface);border-radius:3px;padding:24px;--bg:var(--surface);display:grid!important;align-items:center}
+.fig svg{max-height:100%}
+/* Publications: no drawing, a fixed set of links */
+.slots{display:flex;flex-wrap:wrap;gap:0 18px;margin-top:var(--s2);font:500 var(--t-note)/1.5 var(--sans);color:var(--faint)}
+.slots li::before{content:"["}
+.slots li::after{content:"]"}
+.slots li{min-height:32px;display:inline-flex;align-items:center}
+@media (min-width:941px){
+  html .pub{display:grid;grid-template-columns:128px minmax(0,1fr) var(--side);column-gap:40px}
+  html .pub .meta{display:contents}
+  html .pub .when{grid-area:1/1;font-size:1rem;padding-top:5px}
+  html .pub .tx{grid-area:1/2}
+  html .pub .fact{grid-area:1/3;padding-top:5px}
+  html .pub .fact::before{content:none}
+  html .pub .slots{grid-area:2/2}
+  /* a: date, text, drawing on a plate, as on the blog */
+  .it:not(.pub){display:grid;grid-template:"when tx fig" auto "when fact fig" auto "when res fig" 1fr/128px minmax(0,1fr) 400px;column-gap:40px}
+  .it:not(.pub) .meta{display:contents}
+  .it:not(.pub) .when{grid-area:when;font-size:1rem;padding-top:5px}
+  .it:not(.pub) .fact{grid-area:fact;margin-top:var(--s3)}
+  .fact::before{content:none}
+  .it:not(.pub) .tx{grid-area:tx}
+  .it:not(.pub) .res{grid-area:res}
+  .fig{grid-area:fig;min-height:228px;align-self:start}
+}
+/* C: wires from what goes in to what comes out */
+.io::before{content:"";order:1;flex:1;height:1px;background:rgba(var(--ink-rgb),.45)}
+.io dd:last-child{order:2}
+.io dt{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+@media (prefers-reduced-motion:no-preference){
+  .wait .cut{clip-path:inset(-20px 100% -20px -20px)}
+  .go .cut{clip-path:inset(-20px);transition:clip-path 1200ms var(--out) 150ms}
+}
+@media (max-width:940px){
+  .it .fig{margin-bottom:var(--s4);max-width:560px}
+  .fig{padding:18px}
+  .it .res{margin-top:var(--s1)}
+}

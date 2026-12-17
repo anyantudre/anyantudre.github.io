@@ -13,8 +13,6 @@ tags: [Deep Learning, GANs, PyTorch, Generative AI]
 
 Implementation of a **Deep Convolutional Generative Adversarial Network (DCGAN)** using PyTorch to generate realistic handwritten digits. The model learns to produce images indistinguishable from real MNIST samples.
 
-![GAN Generated Samples](/images/portfolio/gan-samples.png)
-
 ## Architecture
 
 ### Generator Network

@@ -1,0 +1,60 @@
+---
+layout: default
+css: post
+---
+{%- assign lang = page.lang | default: 'en' -%}
+{%- assign t = site.data.t[lang] -%}
+{%- assign blog = '/blog/' -%}
+{%- if lang == 'fr' %}{% assign blog = '/fr/blog/' %}{% endif -%}
+{%- assign post = page -%}
+<article class="post">
+<header class="hd">
+  <a class="back" href="{{ blog | relative_url }}">Blog</a>
+{%- assign long = false -%}
+{%- assign words = page.title | split: ' ' -%}
+{%- for word in words %}{% if word.size > 14 %}{% assign long = true %}{% endif %}{% endfor %}
+  <h1{% if long %} class="long"{% endif %}>{{ page.title }}</h1>
+  <div class="meta note"><p><time datetime="{{ page.date | date: '%Y-%m-%d' }}">{% include date.html d=page.date f='dmy_abbr' %}</time>, {% include minutes.html content=content %}</p>
+{%- if page.translation_en %}<p class="lg"><a href="{{ page.translation_en | relative_url }}" lang="en" hreflang="en">English</a><span aria-current="true">Français</span></p>
+{%- elsif page.translation_fr %}<p class="lg"><span aria-current="true">English</span><a href="{{ page.translation_fr | relative_url }}" lang="fr" hreflang="fr">Français</a></p>
+{%- endif %}</div>
+  <span class="cover{% unless page.strip %} solo{% endunless %}" aria-hidden="true">{% include cover.html %}</span>
+{%- if page.strip %}
+  {% include covers/{{ page.strip }}.svg %}
+{%- endif %}
+</header>
+{% include toc.html %}
+<div class="body">
+{% include sections.html %}
+</div>
+<div class="end">
+  <footer class="tail">
+    <div class="row tg">{% for tag in page.tags %}<a href="{{ blog | relative_url }}#{{ tag }}">{% include tag.html %}</a>{% endfor %}</div>
+{%- assign link = page.url | absolute_url | url_encode %}
+    <div class="row sh"><span>{{ t.share }}</span><a href="https://bsky.app/intent/compose?text={{ link }}">Bluesky</a><a href="https://www.linkedin.com/sharing/share-offsite/?url={{ link }}">LinkedIn</a><a href="https://x.com/intent/post?url={{ link }}">X</a><button type="button" class="lk" aria-live="polite" data-done="{{ t.copied }}">{{ t.copy_link }}</button></div>
+  </footer>
+  <section class="talk" id="comments">
+    <h2>{{ t.comments }}</h2>
+    <div class="rule" aria-hidden="true"><i></i></div>
+    <div class="giscus" data-repo="{{ site.giscus.repo }}" data-repo-id="{{ site.giscus.repo_id }}" data-category="{{ site.giscus.category }}" data-category-id="{{ site.giscus.category_id }}" data-mapping="{{ site.giscus.mapping }}" data-reactions-enabled="{{ site.giscus.reactions_enabled }}" data-emit-metadata="{{ site.giscus.emit_metadata }}" data-input-position="{{ site.giscus.input_position }}" data-lang="{{ lang }}"></div>
+  </section>
+</div>
+{%- comment -%} Newer post first, then the older one or the latest {%- endcomment -%}
+{%- assign mates = site.posts | where: 'lang', lang -%}
+{%- assign newer = nil -%}{%- assign older = nil -%}{%- assign found = false -%}
+{%- for p in mates -%}
+  {%- if p.url == page.url -%}{%- assign found = true -%}
+  {%- elsif found == false -%}{%- assign newer = p -%}
+  {%- elsif older == nil -%}{%- assign older = p -%}
+  {%- endif -%}
+{%- endfor -%}
+{%- assign latest = mates | first -%}
+{%- if newer or older %}
+<nav class="more" aria-label="{{ t.more_posts }}">
+{%- if newer %}{% include next.html post=newer label=t.next_post %}{% endif -%}
+{%- if older %}{% include next.html post=older label=t.previous_post %}
+{%- elsif latest.url != newer.url %}{% include next.html post=latest label=t.latest_post %}{% endif %}
+</nav>
+{%- endif %}
+</article>
+{% include mathjax.html %}

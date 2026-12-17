@@ -1,14 +1,6 @@
 ---
-layout: redesign-legacy
+layout: entry
 title: "Talk map"
 permalink: /talkmap.html
-legacy_wide: true
 ---
-
-<p class="lede">Where the talks happened, plotted from the <span class="call">location</span> field of every entry in <a href="{{ '/teaching-talks/' | relative_url }}">Teaching &amp; talks</a>.</p>
-
-<div class="mapframe">
- <iframe src="{{ '/talkmap/map.html' | relative_url }}" height="640" title="A map of the places these talks were given" loading="lazy"></iframe>
-</div>
-
-<p class="meta">Generated from <a href="https://github.com/academicpages/academicpages.github.io/blob/master/talkmap.ipynb">talkmap.ipynb</a>, which mines the location fields in <span class="call">_talks/</span>.</p>
+<iframe class="map-frame" src="{{ '/talkmap/map.html' | relative_url }}" title="Map of the places where the talks were given" loading="lazy"></iframe>

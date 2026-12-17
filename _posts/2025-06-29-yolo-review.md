@@ -4,6 +4,7 @@ date: 2025-06-29 04:30:00 +0100
 categories: [paper_review]
 tags: [paper_review, deep_learning, cnn, yolo]
 description: YOLO unifies object detection into a single convolutional neural network that processes the entire image in one forward pass.
+cover: yolo
 image:
   path: /images/blog/img_yolo/the_model.png
   alt: YOLO model.

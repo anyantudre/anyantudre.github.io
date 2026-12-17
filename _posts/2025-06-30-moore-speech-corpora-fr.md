@@ -4,6 +4,7 @@ date: 2025-06-30 02:14:00 +0100
 categories: [tutorial]
 tags: [moore, speech-recognition, huggingface, tts, asr]
 description: De la collecte de données au jeu de données prêt pour Hugging Face.
+cover: moore
 image:
   path: /images/blog/img_moore_speech_corpora/crawling_process.png
   alt: Processus de crawl

@@ -1,0 +1,55 @@
+---
+layout: default
+view: home
+lang: fr
+title: "À propos"
+permalink: /fr/
+---
+<section class="split hero">
+  <div>
+    <h1>Wendyellé A. Alban NYANTUDRE</h1>
+    <p class="lede">Je m’intéresse au traitement automatique des langues (TAL), surtout à ses intersections avec l’apprentissage profond et le traitement de la parole.</p>
+    <figure class="net" aria-label="Sections de cette page"><svg data-in="Curiosité scientifique|Travail en profondeur|Esprit critique"></svg><ul><li><a href="#news">Actualités</a></li><li><a href="#about">À propos</a></li><li><a href="#posts">Derniers articles</a></li><li><a href="/fr/projects/">Travaux</a></li><li><a href="/fr/teaching-talks/">Enseignement</a></li><li><a href="/fr/cv/">CV</a></li></ul></figure>
+  </div>
+  <div class="me">
+    <img src="/images/profile.jpg" alt="Portrait d’Alban Nyantudre" width="284" height="355">
+    <div>
+    <p class="note"><b>Ingénieur en apprentissage automatique</b><br>Ouvert à des propositions de doctorat<br>Safi, Maroc, il/lui</p>
+    <ul class="note"><li><a href="mailto:nyantudrealban@gmail.com">{% include icon.html n="mail" %}nyantudrealban@gmail.com</a></li><li><a href="https://github.com/anyantudre">{% include icon.html n="gh" %}GitHub</a></li><li><a href="https://www.linkedin.com/in/anyantudre">{% include icon.html n="li" %}LinkedIn</a></li><li><a href="https://x.com/anyantudre">{% include icon.html n="x" %}X</a></li></ul>
+    <p class="motto" lang="la">« Ad astra, per aspera »</p>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="news">
+  <h2>Actualités</h2><div class="rule" aria-hidden="true"><i></i></div>
+  <ul class="say">
+{%- for item in site.data.news limit: 4 %}
+    {% include news-item.html %}
+{%- endfor %}
+  </ul>
+  <p class="seeall"><a href="/fr/news/"><span>Toutes les actualités</span>{% include arrow.html %}</a></p>
+</section>
+
+<section class="sec" id="about">
+  <h2>À propos</h2><div class="rule" aria-hidden="true"><i></i></div>
+  <div class="split">
+    <div class="prose">
+      <p>Je suis ingénieur. En juillet 2026, j’ai obtenu le <strong>Diplôme d’Ingénieur d’État en Informatique et Intelligence Artificielle</strong> de l’<a href="https://ensas.uca.ma/">École Nationale des Sciences Appliquées</a> de Safi (Université Cadi Ayyad). J’ai des bases solides en mathématiques appliquées et en informatique, et une passion pour l’apprentissage automatique et l’apprentissage profond. Je suis actuellement <strong>ouvert à des propositions de doctorat</strong>. Mon intérêt de recherche porte largement sur l’apprentissage profond, et plus particulièrement sur le TAL, la vision par ordinateur, l’apprentissage multimodal, les modèles multilingues, les technologies de la parole et l’apprentissage par renforcement.</p>
+      <p>Parallèlement à mes études précédentes, j’ai contribué à l’entraînement et au déploiement de modèles de traduction, de reconnaissance de la parole et de synthèse vocale pour le mooré, une langue peu dotée parlée par plus de 7 millions de personnes et disposant de très peu de données. Plus récemment, de mars à août 2026, en tant que stagiaire de recherche Mitacs Globalink, j’ai travaillé sur la modélisation générative hybride quantique-classique pour la conception <i>de novo</i> d’inhibiteurs de la 5-lipoxygénase (pour le traitement des maladies inflammatoires), à l’Université de Moncton (Canada).</p>
+      <p>N’hésitez pas à parcourir mes <a href="/fr/projects/">travaux</a>, à lire le <a href="/fr/blog/">blog</a>, ou à <a href="mailto:nyantudrealban@gmail.com">m’écrire</a>.</p>
+    </div>
+    <div class="note prose"><p>Le <a href="https://fr.wikipedia.org/wiki/%C3%89tudes_d%27ing%C3%A9nieurs_au_Maroc"><i>Diplôme d’Ingénieur d’État</i></a> correspond à cinq ans d’études, au niveau master.</p><p>La 5-lipoxygénase (5-LOX) est une enzyme impliquée dans de nombreuses maladies inflammatoires.</p></div>
+  </div>
+</section>
+
+<section class="sec" id="posts">
+  <div class="sec-h"><h2>Derniers articles</h2><div class="arr"><button type="button" aria-label="Articles précédents">{% include arrow.html back=true %}</button><button type="button" aria-label="Articles suivants">{% include arrow.html %}</button></div></div><div class="rule" aria-hidden="true"><i></i></div>
+  <div class="posts">
+{%- assign latest = site.posts | where: "lang", page.lang %}
+{%- for post in latest limit: 5 %}
+    <article><a href="{{ post.url }}"><span class="cover" aria-hidden="true">{% include cover.html %}</span><span><h3>{{ post.title }}</h3><p class="note">{% include post-meta.html %}</p></span></a></article>
+{%- endfor %}
+  </div>
+  <p class="seeall"><a href="/fr/blog/"><span>Tous les articles</span>{% include arrow.html %}</a></p>
+</section>

@@ -1,10 +1,63 @@
 ---
-layout: redesign-default
+layout: default
 view: work
 lang: en
 title: "Work"
 permalink: /projects/
-redirect_from:
+redirect_from: 
   - /portfolio/
+  - /publications/
 ---
-{% include redesign/work.html %}
+<h1 class="vh">Work</h1>
+
+<section class="sec" id="publications">
+  <h2>Publications</h2><div class="rule" aria-hidden="true"><i></i></div>
+  <ol class="list">
+    <li class="it pub" id="5-lox">
+      <dl class="io"><dt>In</dt><dd>Molecules</dd><dt>Out</dt><dd>Molecules</dd></dl>
+      <div class="tx"><h3>Quantum Machine Learning Approach for the Discovery of <span class="nb">5-Lipoxygenase</span> Inhibitors: Towards New <span class="nb">Anti-Inflammatory</span> Agents</h3></div>
+      <p class="meta note"><b class="when">2026</b><span class="fact"><i>Journal of Computer-Aided Molecular Design</i>, manuscript in preparation</span></p>
+      <ul class="slots" aria-hidden="true"><li>PDF</li><li>arXiv</li><li>OpenReview</li><li>DOI</li><li>Code</li><li>BibTeX</li></ul>
+    </li>
+  </ol>
+</section>
+
+<section class="sec" id="projects">
+  <h2>Projects</h2><div class="rule" aria-hidden="true"><i></i></div>
+  <ul class="list">
+    <li class="it wide" id="fasospeech">
+      <dl class="io"><dt>In</dt><dd>Speech, text</dd><dt>Out</dt><dd>Speech, text</dd></dl>
+      <figure class="fig" data-fig="speech" role="img" aria-label="A recording with one sentence cut out, from 9.626 to 13.549 seconds, and its text in Mooré"></figure>
+      <div class="tx"><h3>FasoSpeechCorpora and FasoSpeech Lab</h3><p>FasoSpeechCorpora turns long recordings into short clips paired with their text. FasoSpeech Lab trains speech synthesis and speech recognition models for Mooré on them.</p></div>
+      <p class="meta note"><b class="when">2025 to present</b><span class="fact">68 h of Mooré speech</span></p>
+      <ul class="res"><li><a href="https://github.com/anyantudre/FasoSpeechCorpora"><span>Corpora code</span></a></li><li><a href="https://github.com/anyantudre/faso-speech-lab"><span>Lab code</span></a></li><li><a href="https://huggingface.co/datasets/anyantudre/MooreSpeechCorporaV2"><span>Dataset</span></a></li><li><a href="https://huggingface.co/spaces/anyantudre/faso-speech-lab"><span>Demo</span></a></li></ul>
+    </li>
+    <li class="it right" id="florence-2">
+      <dl class="io"><dt>In</dt><dd>Images, text</dd><dt>Out</dt><dd>Text, boxes</dd></dl>
+      <figure class="fig" data-fig="boxes" data-words="car|wheel" role="img" aria-label="A car with the boxes Florence-2 returns for car, wheel and wheel"></figure>
+      <div class="tx"><h3>Florence-2 <span class="nb">Vision-Language</span> Model Toolkit</h3><p>Notebooks to run Florence-2, label images with it and fine-tune it, for example on object detection.</p></div>
+      <p class="meta note"><b class="when">2024</b><span class="fact">225 GitHub stars</span></p>
+      <ul class="res"><li><a href="https://github.com/anyantudre/florence-2-cookbook"><span>Code</span></a></li></ul>
+    </li>
+    <li class="it left" id="traffic">
+      <dl class="io"><dt>In</dt><dd>Video</dd><dt>Out</dt><dd>Forecast</dd></dl>
+      <figure class="fig" data-fig="traffic" data-words="15 min of video|next 5 min" role="img" aria-label="Four cameras around a roundabout, fifteen minutes of video, two minutes of delay, five minutes to predict"></figure>
+      <div class="tx"><h3>Video-Based Traffic Congestion Forecasting</h3><p>Congestion at a roundabout, forecast from four cameras with YOLO11 tracking, optical flow, video embeddings and boosted trees.</p></div>
+      <p class="meta note"><b class="when">2026</b><span class="fact">13th of 178, Zindi Barbados challenge</span></p>
+      <ul class="res"><li><a href="https://github.com/anyantudre/zindi-barbados-traffic-analysis"><span>Code</span></a></li><li><a href="https://zindi.africa/competitions/barbados-traffic-analysis-challenge"><span>Challenge</span></a></li></ul>
+    </li>
+    <li class="it right" id="wrinnnai">
+      <dl class="io"><dt>In</dt><dd>Images, speech</dd><dt>Out</dt><dd>Speech</dd></dl>
+      <figure class="fig" data-fig="scene" role="img" aria-label="A camera view of a path with an obstacle, turned into speech"></figure>
+      <div class="tx"><h3>WrinnnAI</h3><p>A mobile assistant for visually impaired people. It describes the scene aloud, warns about obstacles and takes voice commands.</p></div>
+      <p class="meta note"><b class="when">2025</b></p>
+    </li>
+    <li class="it wide" id="datatour">
+      <dl class="io"><dt>In</dt><dd>Tables</dd><dt>Out</dt><dd>Forecast</dd></dl>
+      <figure class="fig" data-fig="sales" data-words="Aug|Sep|Oct|Nov 2024" role="img" aria-label="Daily sales up to October 2024, six model forecasts for November and their vote"></figure>
+      <div class="tx"><h3>DataTour 2024, Pan-African Data Science Nations Cup</h3><p>Units sold per product, forecast for the coming month with a majority vote of six tree models.</p></div>
+      <p class="meta note"><b class="when">2024</b><span class="fact">2nd place among 100+ teams, team lead</span></p>
+      <ul class="res"><li><a href="https://github.com/anyantudre/datatour-2024-forecasting"><span>Code</span></a></li><li><a href="https://bit.ly/datatour2024"><span>Announcement</span></a></li></ul>
+    </li>
+  </ul>
+</section>

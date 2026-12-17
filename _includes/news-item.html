@@ -1,0 +1,4 @@
+<li><time class="note" datetime="{{ item.date | date: '%Y-%m' }}">{% include date.html d=item.date f='my_abbr' %}</time>
+{%- if page.lang == 'fr' %}{% assign what = item.title_fr %}{% assign who = item.who_fr | default: item.who %}{% else %}{% assign what = item.title %}{% assign who = item.who %}{% endif -%}
+{%- if item.page %}<a class="tx" href="{{ '/news/' | append: item.page | append: '/' | relative_url }}">{{ what }}</a>{% else %}<span class="tx">{{ what }}</span>{% endif -%}
+<span class="note who">{{ who }}</span></li>
