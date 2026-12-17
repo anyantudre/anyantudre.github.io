@@ -4,6 +4,7 @@ date: 2025-06-30 02:14:00 +0100
 categories: [tutorial]
 tags: [moore, speech-recognition, huggingface, tts, asr]
 description: From data collection to Hugging Face ready dataset.
+cover: moore
 image:
   path: /images/blog/img_moore_speech_corpora/crawling_process.png
   alt: Crawling Process

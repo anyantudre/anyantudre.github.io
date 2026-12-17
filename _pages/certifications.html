@@ -1,49 +1,21 @@
 ---
-layout: redesign-legacy
+layout: entry
 title: "Awards & certifications"
 permalink: /certifications/
+toc: false
 ---
-
-{%- assign sorted_awards = site.awards | sort: 'date' | reverse -%}
-{%- assign sorted_certs = site.certifications | sort: 'date' | reverse -%}
-
-<p class="lede">The prizes, scholarships and certificates, in full and in one place. The short version lives on the <a href="{{ '/cv/' | relative_url }}">CV</a>.</p>
-
-<h2 id="awards">Awards &amp; honours</h2>
-<div class="rule rule--flat" aria-hidden="true"><svg><use href="#sg1"/></svg></div>
-
-{%- assign award_groups = "scholarship,competition,academic" | split: "," -%}
-{%- assign group_titles = "Scholarships &amp; fellowships,Competitions &amp; hackathons,Academic excellence" | split: "," -%}
-
-{%- for group in award_groups %}
-{%- assign group_awards = sorted_awards | where: "category", group %}
-{%- if group_awards.size > 0 %}
-<h3 id="awards-{{ group }}">{{ group_titles[forloop.index0] }}</h3>
-<ul class="list list--d">
-{%- for award in group_awards %}
- <li><span class="t">{% if award.link %}<a class="tl" href="{{ award.link }}">{{ award.title | escape_once }}</a>{% else %}{{ award.title | escape_once }}{% endif %}</span>{% if award.excerpt %}<span class="d">{{ award.excerpt | strip_html | strip | escape_once }}</span>{% endif %}<span class="meta">{{ award.issuer | escape_once }} <span class="sep">&middot;</span> <time datetime="{{ award.date | date: '%Y-%m' }}">{{ award.date | date: '%B %Y' }}</time>{% if award.award_type %} <span class="sep">&middot;</span> {{ award.award_type | escape_once }}{% endif %}</span></li>
-{%- endfor %}
-</ul>
-{%- endif %}
-{%- endfor %}
-
-{%- assign uncategorised = sorted_awards | where_exp: "a", "a.category == nil" %}
-{%- if uncategorised.size > 0 %}
-<h3 id="awards-other">Other</h3>
-<ul class="list list--d">
-{%- for award in uncategorised %}
- <li><span class="t">{% if award.link %}<a class="tl" href="{{ award.link }}">{{ award.title | escape_once }}</a>{% else %}{{ award.title | escape_once }}{% endif %}</span>{% if award.excerpt %}<span class="d">{{ award.excerpt | strip_html | strip | escape_once }}</span>{% endif %}<span class="meta">{{ award.issuer | escape_once }} <span class="sep">&middot;</span> <time datetime="{{ award.date | date: '%Y-%m' }}">{{ award.date | date: '%B %Y' }}</time></span></li>
-{%- endfor %}
-</ul>
-{%- endif %}
-
-<h2 id="certifications">Certifications &amp; courses</h2>
-<div class="rule rule--flat" aria-hidden="true"><svg><use href="#sg3"/></svg></div>
-
-<ul class="certs">
-{%- for cert in sorted_certs %}
- <li><span class="t"><a class="tl" href="{{ cert.url | relative_url }}">{{ cert.title | escape_once }}</a></span><span class="iss">{{ cert.issuer | escape_once }}</span><span class="cy"><time datetime="{{ cert.date | date: '%Y-%m' }}">{{ cert.date | date: '%Y' }}</time></span></li>
+{%- assign awards = site.awards | sort: 'date' | reverse -%}
+{%- assign certificates = site.certifications | sort: 'date' | reverse -%}
+<h2 id="awards">Awards</h2>
+<ul class="list">
+{%- for item in awards %}
+ <li><a href="{{ item.link | default: item.url }}">{{ item.title | escape_once }}</a>{% if item.excerpt %}<span class="d">{{ item.excerpt | strip_html | strip | escape_once }}</span>{% endif %}<span class="w">{{ item.issuer | escape_once }}, {% include date.html d=item.date f='my' %}</span></li>
 {%- endfor %}
 </ul>
 
-<p class="tail"><a href="{{ '/cv/' | relative_url }}">The full CV &rarr;</a></p>
+<h2 id="certifications">Certifications</h2>
+<ul class="list">
+{%- for item in certificates %}
+ <li><a href="{{ item.url | relative_url }}">{{ item.title | escape_once }}</a><span class="w">{{ item.issuer | escape_once }}, {% include date.html d=item.date f='my' %}</span></li>
+{%- endfor %}
+</ul>

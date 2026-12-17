@@ -1,0 +1,58 @@
+.top{padding-top:var(--s7)}
+.sec{padding-top:var(--s7)}
+.cov,.photo{display:none}
+.cov img,.photo img{width:100%;height:auto;border-radius:3px;outline:1px solid rgba(var(--ink-rgb),.12);outline-offset:-1px}
+.s h3 a{text-decoration-color:var(--faint)}
+.s h3 a:hover{text-decoration-color:var(--accent)}
+.s .tx p{margin-top:4px;font-size:var(--t-small);line-height:1.45;color:var(--muted)}
+.s .when{font-weight:600;color:var(--text);font-variant-numeric:tabular-nums}
+/* Rows on four shared columns: date, session, host, slides */
+.s{display:grid;column-gap:28px;align-items:baseline}
+.s+.s{margin-top:28px}
+/* B: photo and slide covers */
+main.page{display:grid;grid-template-columns:minmax(0,1fr) 480px;column-gap:56px;grid-template-rows:auto 1fr}
+.top{grid-area:1/1}
+.all{display:contents}
+.photo{display:block;grid-area:1/2/3;padding-top:calc(var(--s7) + 8px)}
+.photo figcaption{margin-top:var(--s3)}
+#teaching{grid-area:2/1}
+#teaching .rule i{-webkit-mask-size:auto;mask-size:auto}
+#talks{grid-column:1/-1}
+.s{grid-template-columns:minmax(0,1fr);row-gap:0;align-content:start}
+.s .at{order:3}
+.s .when{order:2;margin-top:10px}
+.s .tx{order:1}
+.s .res{order:4;justify-content:flex-start;margin-top:8px}
+#talks .rows{display:grid;grid-template-columns:minmax(0,1.778fr) minmax(0,1.502fr) minmax(0,1.778fr) minmax(0,1.413fr);column-gap:24px}
+#talks .s{margin:0;grid-row:span 5;grid-template-rows:subgrid}
+#talks .cov{display:block;margin-bottom:14px}
+#talks .tx p{display:none}
+[data-theme=dark] .cov img{filter:brightness(.88)}
+/* C: a Markov chain whose states are the hosts, sessions under their state */
+@media (max-width:900px){
+  .s{grid-template-columns:112px minmax(0,1fr) 60px;column-gap:20px}
+  .s .at{grid-area:2/2}
+  .s .res{grid-area:1/3}
+  main.page{grid-template-columns:minmax(0,1fr) 320px;column-gap:36px}
+  .s .at,.s .res{grid-area:auto}
+  #talks .rows{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:var(--s6)}
+}
+@media (max-width:760px){
+  .top{padding-top:var(--s5)}
+  .s{grid-template-columns:minmax(0,1fr)}
+  .s .at,.s .res{grid-area:auto}
+  .s .when{order:-1}
+  .s .at{margin-top:4px}
+  .s .res{justify-content:flex-start}
+  main.page{display:block}
+  .photo{padding-top:var(--s5)}
+  .s .when{margin-top:6px}
+  .s .res{margin-top:0}
+  #talks .s{grid-row:auto;grid-template-rows:none}
+}
+@media (max-width:480px){
+  #talks .rows{display:block}
+  #talks .s{grid-template-columns:120px minmax(0,1fr);grid-template-rows:repeat(4,auto) 1fr;column-gap:18px;align-items:start}
+  #talks .s+.s{margin-top:var(--s5)}
+  #talks .cov{grid-area:1/1/6;margin:4px 0 0}
+}

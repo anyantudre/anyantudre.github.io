@@ -1,37 +1,25 @@
 ---
-layout: redesign-legacy
+layout: entry
 title: "Categories"
 permalink: /blog/categories/
+redirect_from:
+  - /categories/
+toc: false
 ---
-
-<p class="lede">The posts by the subject they belong to. There is also a <a href="{{ '/blog/tags/' | relative_url }}">tag index</a> and a <a href="{{ '/blog/archives/' | relative_url }}">plain archive</a>.</p>
-
-{%- assign cat_count = 0 -%}
 <ul class="cloud">
-{%- for category in site.categories %}
-{%- assign posts_in_cat = category[1] | where_exp: "item", "item.lang != 'fr'" %}
-{%- if posts_in_cat.size > 0 %}
-{%- assign cat_count = cat_count | plus: 1 %}
- <li><a href="#{{ category[0] | slugify }}">{{ category[0] }}</a> <span class="n">({{ posts_in_cat.size }})</span></li>
-{%- endif %}
-{%- endfor %}
+ <li><a href="{{ '/blog/archives/' | relative_url }}">Archives</a></li>
+ <li><a href="{{ '/blog/tags/' | relative_url }}">Tags</a></li>
 </ul>
 
-{%- for category in site.categories %}
-{%- assign posts_in_cat = category[1] | where_exp: "item", "item.lang != 'fr'" %}
-{%- if posts_in_cat.size > 0 %}
-<h2 id="{{ category[0] | slugify }}">{{ category[0] }}</h2>
-<div class="rule rule--flat" aria-hidden="true"><svg><use href="#sg{{ forloop.index0 | modulo: 6 | plus: 1 }}"/></svg></div>
+{%- assign lang = 'en' -%}
+{%- assign t = site.data.t.en -%}
+{%- assign posts = site.posts | where: 'lang', 'en' -%}
+{%- assign names = posts | map: 'categories' | join: ',' | split: ',' | uniq | sort -%}
+{%- for tag in names %}
+<h2 id="{{ tag }}">{{ t.cats[tag] | default: tag }}</h2>
 <ul class="index">
-{%- for post in posts_in_cat %}
- <li><span class="t"><a class="tl" href="{{ post.url | relative_url }}">{{ post.title }}</a></span><span class="dt"><time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%-d %b %Y" }}</time></span></li>
-{%- endfor %}
+{%- for post in posts %}{% if post.categories contains tag %}
+ <li><a href="{{ post.url | relative_url }}">{{ post.title }}</a><time class="dt" datetime="{{ post.date | date: '%Y-%m-%d' }}">{% include date.html d=post.date f='dmy_abbr' %}</time></li>
+{%- endif %}{% endfor %}
 </ul>
-{%- endif %}
 {%- endfor %}
-
-{%- if cat_count == 0 %}
-<p class="meta">No categories yet.</p>
-{%- endif %}
-
-<p class="tail"><a href="{{ '/blog/' | relative_url }}">Back to the blog &rarr;</a></p>

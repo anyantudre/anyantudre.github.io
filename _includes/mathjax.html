@@ -1,0 +1,12 @@
+{%- if page.math -%}
+<script>MathJax = {tex: {inlineMath: [['$', '$'], ['\\(', '\\)']], displayMath: [['$$', '$$'], ['\\[', '\\]']], processEscapes: true}, chtml: {matchFontHeight: true, mtextInheritFont: true}, options: {enableMenu: false}, startup: {pageReady: function () {
+  function fit() {
+    document.querySelectorAll('.body mjx-container:not([display])').forEach(function (e) {
+      e.classList.remove('long');
+      e.classList.toggle('long', e.offsetWidth > e.parentElement.clientWidth);
+    });
+  }
+  return MathJax.startup.defaultPageReady().then(fit).then(function () { addEventListener('resize', fit); });
+}}};</script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+{%- endif -%}

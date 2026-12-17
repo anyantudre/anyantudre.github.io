@@ -1,0 +1,13 @@
+{%- assign parts = content | split: '<h2 id="' -%}
+{%- if parts.size > 3 and page.toc != false %}
+<nav class="toc note" aria-label="{{ t.contents }}">
+  <ol>
+{%- for part in parts offset: 1 %}
+{%- assign id = part | split: '"' | first -%}
+{%- assign label = part | split: '</h2>' | first | prepend: '<h2 id="' | strip_html %}
+    <li><a href="#{{ id }}"><span>{{ label }}</span></a></li>
+{%- endfor %}
+  </ol>
+  <div class="prog" aria-hidden="true"><i></i><i></i></div>
+</nav>
+{%- endif %}

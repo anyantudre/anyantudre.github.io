@@ -1,0 +1,20 @@
+---
+layout: default
+css: news
+view: news
+lang: fr
+title: "Actualités"
+permalink: /fr/news/
+---
+<h1 class="alone">Actualités</h1>
+{%- assign years = site.data.news | group_by_exp: "n", "n.date | date: '%Y'" %}
+{%- for year in years %}
+<section class="y">
+  <h2>{{ year.name }}</h2><div class="rule" aria-hidden="true"><i></i></div>
+  <ul class="say">
+{%- for item in year.items %}
+    {% include news-item.html %}
+{%- endfor %}
+  </ul>
+</section>
+{%- endfor %}

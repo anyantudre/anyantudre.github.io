@@ -1,22 +1,5 @@
-#
-
-main:
-  - title: "About"
-    url: /
-    key: home
-
-  - title: "Work"
-    url: /projects/
-    key: work
-
-  - title: "Writing"
-    url: /blog/
-    key: blog
-
-  - title: "Teaching"
-    url: /teaching-talks/
-    key: talks
-
-  - title: "CV"
-    url: /cv/
-    key: cv
+- {key: home, url: /, en: "About", fr: "À propos"}
+- {key: work, url: /projects/, en: "Work", fr: "Travaux"}
+- {key: blog, url: /blog/, en: "Blog", fr: "Blog"}
+- {key: teaching, url: /teaching-talks/, en: "Teaching", fr: "Enseignement"}
+- {key: cv, url: /cv/, en: "CV", fr: "CV"}

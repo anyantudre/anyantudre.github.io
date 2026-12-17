@@ -1,0 +1,2 @@
+{%- assign post = include.post %}
+  <a href="{{ post.url | relative_url }}"><span class="cover" aria-hidden="true">{% include cover.html %}</span><span><span class="k">{{ include.label }}</span><h2>{{ post.title }}</h2><span class="k">{% include date.html d=post.date f='dmy_abbr' %}, {% include minutes.html content=post.content %}</span></span></a>

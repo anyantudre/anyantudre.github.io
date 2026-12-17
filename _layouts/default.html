@@ -1,31 +1,26 @@
----
-layout: compress
----
-
-{% include base_path %}
-
 <!doctype html>
-<html lang="{{ site.locale | slice: 0,2 }}" class="no-js"{% if site.site_theme == "dark" %} data-theme="dark"{% endif %}>
-  <head>
-    {% include head.html %}
-    {% include head/custom.html %}
-  </head>
-
-  <body>
-
-    {% include browser-upgrade.html %}
-    {% include masthead.html %}
-
-    {{ content }}
-
-    <div class="page__footer">
-      <footer>
-        {% include footer/custom.html %}
-        {% include footer.html %}
-      </footer>
-    </div>
-
-    {% include scripts.html %}
-
-  </body>
+{%- assign lang = page.lang | default: 'en' -%}
+{%- assign t = site.data.t[lang] -%}
+{%- assign sheet = page.css | default: layout.css | default: page.view %}
+<html lang="{{ lang }}">
+<head>
+{% include head.html %}
+<link rel="stylesheet" href="{{ '/assets/css/site.css' | relative_url }}">
+{%- if sheet %}
+<link rel="stylesheet" href="{{ '/assets/css/' | append: sheet | append: '.css' | relative_url }}">
+{%- endif %}
+</head>
+<body id="top">
+<a class="to-main" href="#main">{{ t.skip }}</a>
+{% include masthead.html %}
+<main class="page" id="main" tabindex="-1">
+{{ content }}
+</main>
+{% include footer.html %}
+<script src="{{ '/assets/js/site.js' | relative_url }}"></script>
+{%- assign scripts = 'home,work,blog,cv,post' | split: ',' -%}
+{%- if scripts contains sheet %}
+<script src="{{ '/assets/js/' | append: sheet | append: '.js' | relative_url }}"></script>
+{%- endif %}
+</body>
 </html>

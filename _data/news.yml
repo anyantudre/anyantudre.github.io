@@ -1,0 +1,38 @@
+# Newest first. `page` is the slug of an entry in _news/, when it has one.
+- date: 2026-08-01
+  title: "2nd place and Best African Participant, Google WAXAL ASR Challenge"
+  title_fr: "2e place et meilleur participant africain, Google WAXAL ASR Challenge"
+  who: "Google Research and Zindi"
+  who_fr: "Google Research et Zindi"
+  page: 2026-08-google-waxal
+- date: 2026-07-01
+  title: "Graduated with a Diplôme d’Ingénieur d’État, ranked 1st of 19"
+  title_fr: "Diplôme d’Ingénieur d’État obtenu, 1er sur 19"
+  who: "ENSA Safi"
+- date: 2026-03-01
+  title: "Started as Mitacs Globalink Research Intern at the Université de Moncton"
+  title_fr: "Début du stage de recherche Mitacs Globalink à l’Université de Moncton"
+  who: "Université de Moncton"
+  page: 2026-03-moncton-research-assistant
+- date: 2026-01-01
+  title: "Mitacs Globalink Research Award"
+  title_fr: "Bourse Mitacs Globalink Research Award"
+  who: "Mitacs Canada"
+  page: 2026-01-mitacs-globalink
+- date: 2025-07-01
+  title: "Webinar on preparing for a career in AI"
+  title_fr: "Webinaire pour préparer sa carrière en IA"
+  who: "GO AI Corporation"
+- date: 2025-06-01
+  title: "MooreSpeechCorpora toolkit released"
+  title_fr: "Publication de la boîte à outils MooreSpeechCorpora"
+  who: "GO AI Corporation"
+  page: 2025-06-moore-speech-corpora
+- date: 2024-10-01
+  title: "Talk on generative AI and large language models"
+  title_fr: "Intervention sur l’IA générative et les grands modèles de langage"
+  who: "Zindi"
+- date: 2024-03-01
+  title: "Started as Machine Learning Engineer, Speech and Language"
+  title_fr: "Début du poste d’ingénieur en apprentissage automatique, parole et langage"
+  who: "GO AI Corporation"

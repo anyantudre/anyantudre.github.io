@@ -1,0 +1,16 @@
+{%- comment -%} Puts a header and line numbers around each highlighted block of include.html {%- endcomment -%}
+{%- capture nl %}
+{% endcapture -%}
+{%- assign blocks = include.html | split: '<div class="language-' -%}
+{{ blocks[0] }}
+{%- for block in blocks offset: 1 -%}
+{%- assign language = block | split: ' ' | first -%}
+{%- assign halves = block | split: '</code></pre></div></div>' -%}
+{%- assign source = halves[0] | split: '<code>' | last -%}
+{%- assign lines = source | split: nl -%}
+<div class="code">
+<header><span>{% include language.html %}</span><button class="copy" type="button" data-done="{{ t.copied }}"><span aria-live="polite">{{ t.copy }}</span><svg class="c1" viewBox="0 0 20 20" aria-hidden="true"><rect x="7" y="7" width="9.5" height="9.5" rx="1.5"/><path d="M13 7V5A1.5 1.5 0 0 0 11.5 3.5H5A1.5 1.5 0 0 0 3.5 5v6.5A1.5 1.5 0 0 0 5 13h2"/></svg><svg class="c2" viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10.5 8.2 14.7 16 6"/></svg></button></header>
+<div class="src"><span class="nos" aria-hidden="true">{% for line in lines %}{{ forloop.index }}{% unless forloop.last %}<br>{% endunless %}{% endfor %}</span><pre tabindex="0"><code>{{ source }}</code></pre></div>
+</div>
+{{ halves[1] }}
+{%- endfor -%}

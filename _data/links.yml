@@ -1,0 +1,6 @@
+- {icon: mail, name: "Email", fr: "E-mail", url: "mailto:nyantudrealban@gmail.com"}
+- {icon: gh, name: "GitHub", url: "https://github.com/anyantudre"}
+- {icon: li, name: "LinkedIn", url: "https://www.linkedin.com/in/anyantudre"}
+- {icon: x, name: "X", url: "https://x.com/anyantudre"}
+- {icon: hf, name: "Hugging Face", url: "https://huggingface.co/anyantudre"}
+- {icon: kg, name: "Kaggle", url: "https://www.kaggle.com/waalbannyantudre"}

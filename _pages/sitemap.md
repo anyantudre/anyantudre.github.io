@@ -1,39 +1,42 @@
 ---
-layout: redesign-legacy
+layout: entry
 title: "Sitemap"
 permalink: /sitemap/
+redirect_from:
+  - /collection-archive/
+  - /page-archive/
+  - /markdown/
+  - /non-menu-page/
+  - /nmp
+  - /nmp/
+  - /md/
+  - /markdown.html
+  - /archive-layout-with-content/
+toc: false
 ---
-
-<p class="lede">Every page and post this site builds. For the robots there is an <a href="{{ '/sitemap.xml' | relative_url }}">XML version</a> as well.</p>
-
-<h2 id="sm-pages">Pages</h2>
-<div class="rule rule--flat" aria-hidden="true"><svg><use href="#sg2"/></svg></div>
+<h2 id="pages">Pages</h2>
 <ul class="index">
 {%- for p in site.pages %}
 {%- if p.title and p.sitemap != false %}
- <li><span class="t"><a class="tl" href="{{ p.url | relative_url }}">{{ p.title }}</a></span></li>
+ <li><a href="{{ p.url | relative_url }}"{% if p.lang == 'fr' %} lang="fr"{% endif %}>{{ p.title }}</a>{% if p.lang == 'fr' %}<span class="dt">Français</span>{% endif %}</li>
 {%- endif %}
 {%- endfor %}
 </ul>
 
-<h2 id="sm-posts">Posts</h2>
-<div class="rule rule--flat" aria-hidden="true"><svg><use href="#sg4"/></svg></div>
+<h2 id="posts">Posts</h2>
 <ul class="index">
-{%- for post in site.posts %}
- <li><span class="t"><a class="tl" href="{{ post.url | relative_url }}">{{ post.title }}</a></span><span class="dt"><time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%-d %b %Y" }}</time></span></li>
+{%- for p in site.posts %}
+ <li><a href="{{ p.url | relative_url }}"{% if p.lang == 'fr' %} lang="fr"{% endif %}>{{ p.title }}</a>{% if p.lang == 'fr' %}<span class="dt">Français</span>{% endif %}</li>
 {%- endfor %}
 </ul>
 
-{%- for collection in site.collections %}
-{%- unless collection.output == false or collection.label == "posts" %}
-{%- if collection.docs.size > 0 %}
-<h2 id="sm-{{ collection.label | slugify }}">{{ collection.label | capitalize }}</h2>
-<div class="rule rule--flat" aria-hidden="true"><svg><use href="#sg{{ forloop.index0 | modulo: 6 | plus: 1 }}"/></svg></div>
+{%- for c in site.collections %}
+{%- unless c.output == false or c.label == 'posts' or c.docs.size == 0 %}
+<h2 id="{{ c.label }}">{{ c.label | capitalize }}</h2>
 <ul class="index">
-{%- for doc in collection.docs %}
- <li><span class="t"><a class="tl" href="{{ doc.url | relative_url }}">{{ doc.title }}</a></span><span class="dt">{% if doc.date %}<time datetime="{{ doc.date | date_to_xmlschema }}">{{ doc.date | date: "%-d %b %Y" }}</time>{% endif %}</span></li>
+{%- for p in c.docs %}
+ <li><a href="{{ p.url | relative_url }}">{{ p.title }}</a></li>
 {%- endfor %}
 </ul>
-{%- endif %}
 {%- endunless %}
 {%- endfor %}

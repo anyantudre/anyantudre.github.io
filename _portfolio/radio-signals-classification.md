@@ -14,8 +14,6 @@ tags: [Deep Learning, Signal Processing, PyTorch, Audio]
 
 A deep learning project for classifying radio signals by converting them to spectrogram images and applying computer vision techniques. This approach bridges signal processing and image classification.
 
-![Radio Signals Spectrograms](/images/portfolio/radio-spectrograms.png)
-
 ## Approach
 
 ### Signal to Image Pipeline

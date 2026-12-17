@@ -15,8 +15,6 @@ tags: [Computer Vision, VLM, Deep Learning, Hugging Face]
 
 A comprehensive toolkit for working with **Microsoft's Florence-2**, a cutting-edge vision-language foundation model. This repository provides ready-to-use notebooks for inference, data annotation, and fine-tuning across multiple computer vision tasks.
 
-![Florence-2 Architecture](/images/portfolio/florence2-arch.png)
-
 ## Why Florence-2?
 
 Florence-2 is an advanced, lightweight foundation vision-language model (0.2B and 0.7B parameters) that achieves results comparable to much larger models like Kosmos-2. Its strength lies in the massive **FLD-5B dataset** containing 5.4 billion visual annotations.
