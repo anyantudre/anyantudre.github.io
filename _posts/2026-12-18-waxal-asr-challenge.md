@@ -5,8 +5,8 @@ categories: [competition]
 tags: [speech-recognition, asr, lingala, shona, waxal, ctc]
 description: The system, the results on new speakers, and one trick that should not have worked.
 image:
-  path: /images/blog/img_waxal/fig1_tikz_b.png
-  alt: The system in three steps, recognise, vote and select.
+  path: /images/blog/img_waxal/fig1_system.png
+  alt: The system, from twelve checkpoints to one transcript per clip.
 lang: en
 ---
 
@@ -22,7 +22,7 @@ The organisers gave 892 audio clips and nothing else, not even the language of e
 
 Each clip is transcribed by twelve models. Ten are w2v-BERT 2.0 models that I trained with CTC, the two others are Whisper models. Some of them are decoded more than once, which makes 43 transcripts per clip. Then, the transcripts vote on every character, and since I do seven different votes I get seven candidates. I keep the one that is closest to all the other transcripts.
 
-![The system in three steps](/images/blog/img_waxal/fig1_tikz_b.png)
+![The system, from twelve checkpoints to one transcript per clip](/images/blog/img_waxal/fig1_system.png)
 
 Listen to this Shona clip from WAXAL (`sna_99828`). The speaker says weTwitter. All four models write it wrong, but not at the same letter, and this is why the vote finds the right word.
 
