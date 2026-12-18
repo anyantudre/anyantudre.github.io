@@ -35,6 +35,7 @@ html .it+.it{margin-top:var(--s8)}
 .slots li::before{content:"["}
 .slots li::after{content:"]"}
 .slots li{min-height:32px;display:inline-flex;align-items:center}
+.slots a{color:var(--text)}
 @media (min-width:941px){
   html .pub{display:grid;grid-template-columns:128px minmax(0,1fr) var(--side);column-gap:40px}
   html .pub .meta{display:contents}
@@ -42,7 +43,7 @@ html .it+.it{margin-top:var(--s8)}
   html .pub .tx{grid-area:1/2}
   html .pub .fact{grid-area:1/3;padding-top:5px}
   html .pub .fact::before{content:none}
-  html .pub .slots,html .pub .res{grid-area:2/2}
+  html .pub .slots{grid-area:2/2}
   /* a: date, text, drawing on a plate, as on the blog */
   .it:not(.pub){display:grid;grid-template:"when tx fig" auto "when fact fig" auto "when res fig" 1fr/128px minmax(0,1fr) 400px;column-gap:40px}
   .it:not(.pub) .meta{display:contents}
