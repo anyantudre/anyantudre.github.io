@@ -27,7 +27,7 @@ en:
   tags: "Tags"
   no_post: "No post found"
   cats: {paper_review: "Paper reviews", tutorial: "Tutorials"}
-  cat: {paper_review: "Paper review", tutorial: "Tutorial"}
+  cat: {paper_review: "Paper review", tutorial: "Tutorial", competition: "Competition"}
   tag: {paper_review: "paper review", huggingface: "hugging face", moore: "mooré"}
   up: {work: "Work", teaching: "Teaching", news: "News", awards: "Awards and certifications"}
   stars: "GitHub stars"
@@ -64,7 +64,7 @@ fr:
   tags: "Mots-clés"
   no_post: "Aucun article trouvé"
   cats: {paper_review: "Revues d’articles", tutorial: "Tutoriels"}
-  cat: {paper_review: "Revue d’article", tutorial: "Tutoriel"}
+  cat: {paper_review: "Revue d’article", tutorial: "Tutoriel", competition: "Compétition"}
   tag: {paper_review: "revue d’article", huggingface: "hugging face", moore: "mooré", speech-recognition: "reconnaissance de la parole"}
   up: {work: "Travaux", teaching: "Enseignement", news: "Actualités", awards: "Prix et certifications"}
   stars: "étoiles GitHub"
